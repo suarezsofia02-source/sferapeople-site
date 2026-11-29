@@ -90,6 +90,8 @@ STYLE = '''<style>
 .ic h2{margin:0;font-size:22px;line-height:28px;font-weight:600;letter-spacing:-.02em}
 .ic p{margin:0;font-size:16px;line-height:25px;color:#565075}
 .ic .tg{display:flex;align-items:center;gap:12px}.ic .tg b{font:500 11px/14px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#4a3cc9;background:#e9e5fb;border-radius:999px;padding:5px 11px}.ic .tg span{color:#8a84a8}
+.by{margin:-6px 0 0;font-size:15px;color:#565075}
+.method{margin:8px 0 0;padding:16px 20px;border-radius:16px;background:rgba(255,255,255,.65);border:1px solid #d8d3f0;font-size:15px !important;line-height:24px !important}
 .pub{margin-top:40px;font-size:14px;color:#8a84a8}
 .ic span{font:500 11px/14px 'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#4a3cc9}
 </style>
@@ -104,31 +106,39 @@ ORDER = ["how-to-hire-senior-engineers-in-latam", "contractor-vs-employee-eor-la
 for p in sorted(glob.glob("tools/insights/*.md"), key=lambda x: ORDER.index(os.path.basename(x)[:-3]) if os.path.basename(x)[:-3] in ORDER else 99):
     m, body = parse(p); arts.append(m)
     url = "%s/insights/%s" % (BASE, m["slug"])
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": m["title"],
+    ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": m["title"],
           "description": m["description"], "datePublished": m["date"], "dateModified": m["date"],
-          "mainEntityOfPage": url, "author": {"@type": "Organization", "name": "sfera", "url": BASE},
+          "mainEntityOfPage": url, "author": {"@type": "Person", "name": "Sofía Suárez", "jobTitle": "Founder of sfera", "url": BASE},
           "publisher": {"@type": "Organization", "name": "sfera", "url": BASE}}
+    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "sfera", "item": BASE},
+        {"@type": "ListItem", "position": 2, "name": "Insights", "item": BASE + "/insights"},
+        {"@type": "ListItem", "position": 3, "name": m["title"], "item": url}]}
+    method = ('<p class="method"><strong>Method:</strong> %s</p>' % inline(m["method"])) if m.get("method") else ""
     page = (set_head(head, m["title"] + " | sfera", m["description"], url, "article")
             + '<script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+            + '<script type="application/ld+json">%s</script>\n' % json.dumps(bc, ensure_ascii=False)
             + STYLE + body_open
             + '''  <section style="position: relative; padding: 48px 24px 112px; background: #f3f1fb;">
     <article class="art">
       <p class="kick"><a href="/insights">Insights</a> / %s / %s</p>
       <h1>%s</h1>
+      <p class="by">By Sofía Suárez, founder of sfera</p>
 %s
+      %s
       <p class="pub">Published %s</p>
       %s
     </article>
   </section>
 
-''' % (html.escape(m["tag"]), html.escape(m["read"]), html.escape(m["title"]), render(body), datetime.date.fromisoformat(m["date"]).strftime("%B %-d, %Y"), cta())
+''' % (html.escape(m["tag"]), html.escape(m["read"]), html.escape(m["title"]), render(body), method, datetime.date.fromisoformat(m["date"]).strftime("%B %-d, %Y"), cta())
             + foot + "\n</div>\n</body>\n</html>\n")
     open("insights/%s.html" % m["slug"], "w").write(page)
 
 url = BASE + "/insights"
 cards = "".join('<a class="ic" href="/insights/%s"><div class="tg"><b>%s</b><span>%s</span></div><h2>%s</h2><p>%s</p></a>' % (
     m["slug"], html.escape(m["tag"]), html.escape(m["read"]), html.escape(m["title"]), html.escape(m["description"])) for m in arts)
-idx = (set_head(head, "People strategy hub | sfera", "Hiring intelligence for local and global companies: market signals on pay, contract setups and hiring processes. Practical guides and articles for companies building world class teams.", url, "website")
+idx = (set_head(head, "People Strategy Hub: HR Data, Polls and Guides | sfera", "Hiring intelligence for local and global companies: market signals on pay, contract setups and hiring processes. Practical guides and articles for companies building world class teams.", url, "website")
        + STYLE + body_open + '''  <section style="position: relative; padding: 48px 24px 112px; background: #f3f1fb;">
     <div class="art" style="max-width:1000px">
       <p class="kick">Insights</p>
