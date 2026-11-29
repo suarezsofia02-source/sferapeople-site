@@ -10,7 +10,7 @@ Hiring senior engineers in Latin America can give a US startup strong talent and
 
 ## 1. Define the role before you define the market
 
-Write down what this person will own in the first six months. Be specific about the stack, the level of autonomy and the hours of overlap you need with your team. LatAm is not one market, and a search for "a senior engineer in LatAm" is much harder to run than a search for "a senior Node.js engineer in Argentina or Colombia with four hours of overlap."
+Write down what this person will own in the first six months. Be specific about the stack, the level of autonomy and the hours of overlap you need with your team. LatAm is not one market, and a search for "a senior engineer in LatAm" is much harder to run than a search for "a senior Node.js engineer in Argentina or Colombia with four hours of overlap." If Argentina is on your list, we wrote a separate [practical guide to hiring software engineers in Argentina](/insights/hiring-software-engineers-in-argentina).
 
 ## 2. Choose the setup early
 
