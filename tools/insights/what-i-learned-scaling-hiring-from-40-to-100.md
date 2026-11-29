@@ -20,7 +20,7 @@ Before you spend money on more sourcing, look at where candidates actually sit w
 
 The first thing I built was not a system. It was a document that defined which interviews every process would have: the ones that repeat in every search, like the culture conversation, and the ones that change with the area and the role.
 
-At 40 people I would not start with an ATS. Start with clear stages, a consistent set of interviews, and a shared idea of what each one is evaluating. That company never bought an ATS, and we still hired 60 people. If you want the stages we would set up, read [how to set up your hiring process before your first 10 hires](/insights/hiring-process-before-your-first-hires).
+At 40 people I would not start with an ATS. Start with clear stages, a consistent set of interviews, and a shared idea of what each one is evaluating. That company never bought an ATS, and it still grew from 40 to 100 people. If you want the stages we would set up, read [how to set up your hiring process before your first 10 hires](/insights/hiring-process-before-your-first-hires).
 
 ## When hiring managers resist, it is usually about time
 
