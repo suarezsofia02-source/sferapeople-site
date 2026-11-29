@@ -54,6 +54,8 @@ This is general information, not legal advice.
 4. **Measure it.** Time saved, mistakes found and candidate feedback.
 5. **Improve, then add the next workflow.** Small steps beat a big system nobody trusts.
 
+Busy hiring managers are a good place to start, because they lose the most time to reminders and scheduling. Our founder wrote about this in [What I learned taking a company from 40 to 100 people](/insights/what-i-learned-scaling-hiring-from-40-to-100).
+
 ## A simple HR setup with AI for a small company
 
 If you have no People team yet, this is a reasonable base:

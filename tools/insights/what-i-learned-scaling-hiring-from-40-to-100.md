@@ -20,7 +20,7 @@ Before you spend money on more sourcing, look at where candidates actually sit w
 
 The first thing I built was not a system. It was a document that defined which interviews every process would have: the ones that repeat in every search, like the culture conversation, and the ones that change with the area and the role.
 
-At 40 people I would not start with an ATS. Start with clear stages, a consistent set of interviews, and a shared idea of what each one is evaluating. That company never bought an ATS, and we still hired 60 people.
+At 40 people I would not start with an ATS. Start with clear stages, a consistent set of interviews, and a shared idea of what each one is evaluating. That company never bought an ATS, and we still hired 60 people. If you want the stages we would set up, read [how to set up your hiring process before your first 10 hires](/insights/hiring-process-before-your-first-hires).
 
 ## When hiring managers resist, it is usually about time
 
@@ -28,7 +28,7 @@ The resistance I found was not with leadership. It was with hiring managers, and
 
 It would be easy to read that as a buy-in problem. It was not. They were running several searches on top of their actual jobs, and nothing reminded them to leave feedback, so they did not leave feedback.
 
-What moved the needle was taking work off their plate: automations for candidates and for them, so scheduling and the back and forth about a candidate stopped depending on someone remembering.
+What moved the needle was taking work off their plate: automations for candidates and for them, so scheduling and the back and forth about a candidate stopped depending on someone remembering. We write about where automation helps and where a person must decide in [AI in HR and hiring](/insights/ai-in-hr-what-to-automate-and-what-a-person-decides).
 
 If people are not following your process, assume the process is too expensive for them before you assume they do not care.
 

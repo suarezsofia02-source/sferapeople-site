@@ -52,4 +52,4 @@ Contractor versus employee has legal and tax consequences that depend on the cou
 
 We support teams at every stage, from founders hiring without a People team to fast-growing companies that need to scale their teams without lowering the bar. We do not give legal advice, but we can help you understand what candidates in the region expect so your offer is competitive. If you are planning a hire in LatAm, [book a call](https://cal.com/sofia-suarez-ms4fk6/intro).
 
-You can also read our companion poll on pay: [What senior engineers in LatAm earn per month](/insights/latam-senior-engineer-salary-poll).
+You can also read our companion poll on pay: [What senior engineers in LatAm earn per month](/insights/latam-senior-engineer-salary-poll). For the full process, from defining the role to closing the offer, see our [guide to hiring senior engineers in LatAm](/insights/how-to-hire-senior-engineers-in-latam).
