@@ -14,6 +14,14 @@ We recruit engineers in Argentina and the rest of Latin America. This is what we
 
 Argentina does not change its clocks, so the gap with the US moves twice a year. For East Coast teams there is almost a full working day in common. For the West Coast there are fewer shared hours, so say in the job post which ones the engineer needs to be online.
 
+## Why a first hire here is worth testing
+
+Think about what a founder is really trying to do with the next engineer. Not only fill a seat: build a team that ships, stays and can grow, without betting the company on one hire. Looking beyond your own city, or the US, gives you a wider pool for the same role, and in Argentina that pool works close to your hours.
+
+It is also a small experiment. One role, one person, the same working day as your team. If it goes well, you have a new way to grow. If it does not, you learned it with a single hire.
+
+And the way you run that experiment matters more than the country. The people you want have options. They tell us they value pay in dollars, a clear setup and a process that respects their time. The teams that make that easy are the ones that close the hire. The next section shows what our network says.
+
 ## What our network tells us
 
 We run short polls on LinkedIn with people in our network. Three results stand out, with the limits that come with any poll like this:
