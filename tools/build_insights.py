@@ -55,7 +55,7 @@ def parse(path):
     return meta, body
 
 def set_head(h, title, desc, url, og_type):
-    h = h.replace("sfera | Open searches", html.escape(title, quote=True))
+    h = h.replace("Open roles | sfera", html.escape(title, quote=True))
     a = h.index('<meta name="description" content="') + len('<meta name="description" content="')
     h = h[:a] + html.escape(desc, quote=True) + h[h.index('"', a):]
     h = h.replace('<meta property="og:description" content="Roles we are hiring for right now.">',

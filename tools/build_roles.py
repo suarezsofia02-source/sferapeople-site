@@ -54,7 +54,7 @@ for s in data:
     slug, title = s["slug"], s["title"]
     desc_html = blocks(s.get("details") or s["summary"])
     url = "%s/roles/%s" % (BASE, slug)
-    h = head.replace("sfera | Open searches", "%s | sfera" % title)
+    h = head.replace("Open roles | sfera", "%s | sfera" % title)
     a = h.index('<meta name="description" content="') + len('<meta name="description" content="')
     h = h[:a] + html.escape(s["summary"], quote=True) + h[h.index('"', a):]
     h = h.replace("https://sferapeople.com/searches", url)
