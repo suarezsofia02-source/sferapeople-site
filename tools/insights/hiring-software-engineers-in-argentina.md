@@ -21,6 +21,7 @@ We run short polls on LinkedIn with people in our network. Three results stand o
 - In a poll of 203 people, 59% preferred to be contractors paid in USD, and 19% said it depends on the offer. More in [Contractor, local employee or EOR](/insights/contractor-vs-employee-eor-latam-engineers).
 - In a poll of 127 people, 58% said salary in USD is what matters most in an offer from a US startup. More in [What LatAm engineers want from a US job](/insights/what-latam-engineers-want-from-us-jobs).
 - In a poll of 67 people, 43% said 5+ interview rounds make them drop out of a hiring process. With that few votes it is a signal, not a study.
+- In a small poll answered only by people who chose to take part, 65% said they would stay in a hiring process for up to 2 to 3 weeks, and only 12% for more than 5 weeks.
 
 These polls cover our network across Latin America, not only Argentina. The setup is a decision to make with your lawyer or accountant, and none of this replaces that.
 
