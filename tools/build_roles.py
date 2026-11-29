@@ -6,9 +6,9 @@ Evergreen (always open) entries get a page but no JobPosting markup."""
 import json, html, os, glob, subprocess, datetime
 BASE = "https://sferapeople.com"
 LOC = {  # slug -> (locality, region, country, employmentType or None)
-    "software-engineer-ai-mfc": ("Buenos Aires", "Buenos Aires", "AR", "FULL_TIME"),
-    "software-engineer-infra-mfc": ("Buenos Aires", "Buenos Aires", "AR", "FULL_TIME"),
-    "software-engineer-backend-nodejs-cocos": ("Vicente Lopez", "Buenos Aires", "AR", None),
+    "software-engineer-ai": ("Buenos Aires", "Buenos Aires", "AR", "FULL_TIME"),
+    "software-engineer-infrastructure": ("Buenos Aires", "Buenos Aires", "AR", "FULL_TIME"),
+    "software-engineer-backend-nodejs": ("Buenos Aires", "Buenos Aires", "AR", None),
 }
 LISTS = {"What you will do", "What we are looking for"}
 
