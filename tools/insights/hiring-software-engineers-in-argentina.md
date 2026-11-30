@@ -1,7 +1,7 @@
 ---
 title: Hiring software engineers in Argentina: what US startups get wrong
 slug: hiring-software-engineers-in-argentina
-description: Argentina is a top option for US startups hiring senior engineers. Here is what our polls say about pay, setup and process, and where companies lose good candidates.
+description: Argentina is a top option for US startups hiring senior engineers. What candidates in our network expect, and where companies lose good people.
 date: 2026-11-29
 tag: Hiring guide
 read: 3 min read
