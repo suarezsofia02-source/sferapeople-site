@@ -8,7 +8,7 @@ read: 3 min read
 ---
 Most US founders who look at Argentina do it for the same reason: they want senior engineers who work close to their hours. That part is true. What surprises them is everything around it. Pay gets talked about in dollars, a lot of people work as contractors, and good candidates won't wait around for a slow process.
 
-We recruit engineers in Argentina and across Latin America, so this is what we see from the recruiting side. It isn't legal or tax advice.
+We recruit engineers in Argentina and across Latin America, so this is what we see from the recruiting side. It isn't legal or tax advice. For the bigger picture across the region, see [Hiring senior engineers in LatAm](/insights/how-to-hire-senior-engineers-in-latam).
 
 ## The hours are the easy part
 
