@@ -15,14 +15,13 @@ var css='\
 .sc-orb.sm{--s:34px;animation:none;box-shadow:inset 0 -3px 7px rgba(90,75,218,.25),0 4px 12px rgba(90,75,218,.25)}\
 .sc-orb.lg{--s:76px}\
 @keyframes sc-bob{50%{transform:translateY(-4px)}}@keyframes sc-spin{to{transform:rotate(360deg)}}@keyframes sc-blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.1)}}\
-.sc-launch{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:9990;display:flex;align-items:center;gap:10px;flex-direction:row-reverse;font-family:Geist,"Helvetica Neue",Arial,sans-serif}\
+.sc-launch{position:fixed;left:max(18px,env(safe-area-inset-left,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9990;display:flex;align-items:center;gap:10px;font-family:Geist,"Helvetica Neue",Arial,sans-serif}\
 .sc-lbtn{width:68px;height:68px;border-radius:50%;border:1px solid #d8d3f0;background:rgba(255,255,255,.92);display:grid;place-items:center;cursor:pointer;box-shadow:0 16px 40px rgba(90,75,218,.22);transition:transform .25s;padding:0}\
 .sc-lbtn:hover{transform:translateY(-3px) scale(1.04)}\
-.sc-tip{background:#fff;border:1px solid #d8d3f0;border-radius:16px 16px 4px 16px;padding:10px 14px;font-size:14px;line-height:20px;color:#14112b;box-shadow:0 10px 30px rgba(20,17,43,.1);animation:sc-tipin .5s .8s cubic-bezier(.2,.8,.2,1) backwards;max-width:190px}\
+.sc-tip{background:#fff;border:1px solid #d8d3f0;border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:14px;line-height:20px;color:#14112b;box-shadow:0 10px 30px rgba(20,17,43,.1);animation:sc-tipin .5s .8s cubic-bezier(.2,.8,.2,1) backwards;max-width:190px}\
 @keyframes sc-tipin{from{opacity:0;transform:translateY(8px) scale(.95)}}\
 .sc-launch.open .sc-tip{display:none}\
-body.sc-open .wa{display:none !important}\
-.sc-panel{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:9991;width:min(380px,calc(100vw - 32px));height:min(600px,calc(100svh - 120px));display:none;flex-direction:column;border-radius:28px;background:#fff;border:1px solid #d8d3f0;box-shadow:0 30px 80px rgba(20,17,43,.25);overflow:hidden;transform-origin:bottom right;font-family:Geist,"Helvetica Neue",Arial,sans-serif;color:#14112b;text-align:left}\
+.sc-panel{position:fixed;left:max(18px,env(safe-area-inset-left,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9991;width:min(380px,calc(100vw - 32px));height:min(600px,calc(100svh - 48px));display:none;flex-direction:column;border-radius:28px;background:#fff;border:1px solid #d8d3f0;box-shadow:0 30px 80px rgba(20,17,43,.25);overflow:hidden;transform-origin:bottom left;font-family:Geist,"Helvetica Neue",Arial,sans-serif;color:#14112b;text-align:left}\
 .sc-panel.open{display:flex;animation:sc-pin .35s cubic-bezier(.2,.9,.25,1)}\
 @keyframes sc-pin{from{opacity:0;transform:translateY(16px) scale(.94)}}\
 .sc-ph{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid #e0dcff;background:linear-gradient(180deg,#fff,#f1effd)}\
@@ -65,7 +64,7 @@ body.sc-open .wa{display:none !important}\
 .sc-lbtn:focus-visible,.sc-send:focus-visible,.sc-chip:focus-visible,.sc-cta:focus-visible,.sc-x:focus-visible{outline:2px solid #4a3cc9;outline-offset:2px}\
 .sc-hl{animation:sc-hl 2.4s ease-out}\
 @keyframes sc-hl{0%{box-shadow:0 0 0 0 rgba(143,134,232,.0)}15%{box-shadow:0 0 0 10px rgba(143,134,232,.45)}100%{box-shadow:0 0 0 0 rgba(143,134,232,0)}}\
-@media (max-width:520px){.sc-panel{right:16px;left:16px;width:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));height:min(640px,calc(100svh - 32px))}.sc-launch{right:16px}.sc-tip{display:none}}\
+@media (max-width:520px){.sc-panel{right:16px;left:16px;width:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));height:min(640px,calc(100svh - 32px))}.sc-launch{left:16px}.sc-tip{display:none}}\
 @media (prefers-reduced-motion:reduce){.sc-orb,.sc-orb::before,.sc-eye,.sc-tip,.sc-panel.open,.sc-msg,.sc-dots i,.sc-hl{animation:none !important}.sc-lbtn,.sc-chip{transition:none}}';
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 var ORB='<span class="sc-face"><i class="sc-eye l"></i><i class="sc-eye r"></i><b class="sc-mouth"></b></span>';
