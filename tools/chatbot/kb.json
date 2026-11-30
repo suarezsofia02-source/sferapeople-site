@@ -1698,6 +1698,344 @@
    "who": "Founder",
    "link": "/#how",
    "linkLabel": "See how we work"
+  },
+  {
+   "id": 90,
+   "cat": "process",
+   "q": "What do you check in the first screening call?",
+   "keywords": [
+    "assess",
+    "call",
+    "check",
+    "english",
+    "evaluate",
+    "first",
+    "screening",
+    "skills",
+    "soft",
+    "technical",
+    "vet"
+   ],
+   "a": "We check experience, motivation, salary expectations and English. We add a few technical questions to see whether the person fits what you need, and we assess soft skills like communication, ownership and decision making.",
+   "who": "Founder",
+   "link": "/#how",
+   "linkLabel": "See how we work"
+  },
+  {
+   "id": 91,
+   "cat": "process",
+   "q": "Do you check references?",
+   "keywords": [
+    "check",
+    "reference",
+    "references"
+   ],
+   "a": "On request. Usually the client checks references, and we can help you get more reference contacts.",
+   "who": "Founder",
+   "link": "/#how",
+   "linkLabel": "See how we work"
+  },
+  {
+   "id": 92,
+   "cat": "process",
+   "q": "Do you use technical tests or take-home challenges?",
+   "keywords": [
+    "assessment",
+    "challenge",
+    "coding",
+    "take-home",
+    "technical",
+    "test"
+   ],
+   "a": "We use your own technical tests, and we can send them to candidates for you.",
+   "who": "Founder",
+   "link": "/#how",
+   "linkLabel": "See how we work"
+  },
+  {
+   "id": 93,
+   "cat": "process",
+   "q": "How do you check a candidate's English?",
+   "keywords": [
+    "check",
+    "english",
+    "fluent",
+    "language",
+    "level"
+   ],
+   "a": "In the interview, which we run in English.",
+   "who": "Founder",
+   "link": "/#how",
+   "linkLabel": "See how we work"
+  },
+  {
+   "id": 94,
+   "cat": "process",
+   "q": "How do you keep screening fair?",
+   "keywords": [
+    "bias",
+    "consistent",
+    "criteria",
+    "fair",
+    "fairness",
+    "same",
+    "scorecard"
+   ],
+   "a": "We try to measure every candidate with the same yardstick, adjusting what we emphasize to what you asked for in the kick-off. A person reviews every candidate, and we keep notes on why each one fits, so the decision is easy to explain.",
+   "who": "Founder",
+   "link": "/#how",
+   "linkLabel": "See how we work"
+  },
+  {
+   "id": 95,
+   "cat": "process",
+   "q": "What do we get for each candidate you present?",
+   "keywords": [
+    "candidate",
+    "get",
+    "notes",
+    "present",
+    "profile",
+    "receive",
+    "scorecard",
+    "summary"
+   ],
+   "a": "Our screening notes and why we see the person as a fit. If we agreed a scorecard with you in the kick-off, you get that too. We also share salary expectations, availability to start, ownership, decision making, technical skills and the projects they have led.",
+   "who": "Founder",
+   "link": "/#how",
+   "linkLabel": "See how we work"
+  },
+  {
+   "id": 96,
+   "cat": "process",
+   "q": "What if none of the candidates fit?",
+   "keywords": [
+    "candidates",
+    "fit",
+    "match",
+    "no",
+    "none",
+    "not",
+    "recalibrate",
+    "wrong"
+   ],
+   "a": "We recalibrate the profile with you and keep searching.",
+   "who": "Founder",
+   "link": "/#how",
+   "linkLabel": "See how we work"
+  },
+  {
+   "id": 97,
+   "cat": "process",
+   "q": "How many interview rounds do you recommend?",
+   "keywords": [
+    "how",
+    "interview",
+    "many",
+    "recommend",
+    "rounds",
+    "stages"
+   ],
+   "a": "We recommend as few rounds as you can run while still assessing what matters, and a clear reason for each one. In a poll in our network, 43% said that 5+ interview rounds make them walk away from a process.",
+   "who": "Founder",
+   "link": "/insights/what-latam-engineers-want-from-us-jobs",
+   "linkLabel": "Read the article"
+  },
+  {
+   "id": 98,
+   "cat": "pricing",
+   "q": "How do you charge for an Embedded Recruiter?",
+   "keywords": [
+    "charge",
+    "cost",
+    "embedded",
+    "fee",
+    "monthly",
+    "price",
+    "recruiter"
+   ],
+   "a": "It is monthly. The amount depends on the scope, and we set it out in the proposal.",
+   "who": "Founder",
+   "link": "/#faq",
+   "linkLabel": "See the Q&A"
+  },
+  {
+   "id": 99,
+   "cat": "pricing",
+   "q": "When is the fee paid?",
+   "keywords": [
+    "fee",
+    "invoice",
+    "paid",
+    "pay",
+    "payment",
+    "timing",
+    "when"
+   ],
+   "a": "The fee is paid when the candidate joins your team. Any upfront payment, when it applies, and the rest of the terms are in the proposal.",
+   "who": "Founder",
+   "link": "/#faq",
+   "linkLabel": "See the Q&A"
+  },
+  {
+   "id": 100,
+   "cat": "pricing",
+   "q": "Do you offer better terms for several searches?",
+   "keywords": [
+    "better",
+    "bulk",
+    "discount",
+    "discounts",
+    "give",
+    "many",
+    "multiple",
+    "roles",
+    "searches",
+    "several",
+    "terms",
+    "volume"
+   ],
+   "a": "Yes. If you open several searches, we can offer better terms. We agree them in the proposal.",
+   "who": "Founder",
+   "link": "/#faq",
+   "linkLabel": "See the Q&A"
+  },
+  {
+   "id": 101,
+   "cat": "pricing",
+   "q": "How do we pay for your service?",
+   "keywords": [
+    "card",
+    "invoice",
+    "method",
+    "methods",
+    "paid",
+    "pay",
+    "paying",
+    "payment",
+    "payoneer",
+    "service",
+    "transfer",
+    "usd",
+    "wise"
+   ],
+   "a": "We invoice in USD. We confirm the payment method in the proposal.",
+   "who": "Founder",
+   "link": "/#faq",
+   "linkLabel": "See the Q&A"
+  },
+  {
+   "id": 102,
+   "cat": "clients",
+   "q": "Have you helped US companies hire in LatAm?",
+   "keywords": [
+    "america",
+    "american",
+    "companies",
+    "experience",
+    "hire",
+    "latam",
+    "latin",
+    "us"
+   ],
+   "a": "Yes. We work with US teams hiring in LatAm. We do not share client names without their approval, but on an intro call we can describe the industry and the roles we have hired for.",
+   "who": "Founder",
+   "link": "/#clients",
+   "linkLabel": "See our clients"
+  },
+  {
+   "id": 103,
+   "cat": "about",
+   "q": "Why work with you instead of hiring on our own?",
+   "keywords": [
+    "benefit",
+    "in-house",
+    "instead",
+    "own",
+    "why",
+    "with",
+    "work",
+    "you"
+   ],
+   "a": "Time, network and filters. We take the search off your plate, so your team only meets people who have already been screened. We bring a network of specialist recruiters and our own talent pool, and Sofi reviews every candidate before you see them.",
+   "who": "Founder",
+   "link": "/#about",
+   "linkLabel": "Meet the team"
+  },
+  {
+   "id": 104,
+   "cat": "about",
+   "q": "How are you different from other recruiting agencies?",
+   "keywords": [
+    "agencies",
+    "agency",
+    "compare",
+    "competitors",
+    "difference",
+    "different",
+    "other",
+    "why",
+    "you"
+   ],
+   "a": "A network of specialist recruiters matched to your stack and market. Sofi reviews every candidate before we send them to you. We build the process and the data behind hiring, not only fill the role. We use AI at every step, and a person makes every decision. And the scope, timing and fees are clear in the proposal before we start.",
+   "who": "Founder",
+   "link": "/#about",
+   "linkLabel": "Meet the team"
+  },
+  {
+   "id": 105,
+   "cat": "about",
+   "q": "How do you choose the recruiters in your network?",
+   "keywords": [
+    "choose",
+    "freelance",
+    "network",
+    "quality",
+    "recruiters",
+    "select",
+    "vet"
+   ],
+   "a": "Sofi interviews each recruiter and reviews their track record, their career growth and the companies and industries they have worked in. Every recruiter signs an NDA.",
+   "who": "Founder",
+   "link": "/#about",
+   "linkLabel": "Meet the team"
+  },
+  {
+   "id": 106,
+   "cat": "about",
+   "q": "How do you protect our data and candidates' data?",
+   "keywords": [
+    "candidates",
+    "confidential",
+    "data",
+    "gdpr",
+    "nda",
+    "privacy",
+    "protect",
+    "security"
+   ],
+   "a": "Every recruiter in our network signs an NDA, and our privacy policy explains how we handle candidates' data.",
+   "who": "Founder",
+   "link": "/privacy",
+   "linkLabel": "Read our privacy policy"
+  },
+  {
+   "id": 107,
+   "cat": "market",
+   "q": "Can you give us salary data for a specific role?",
+   "keywords": [
+    "benchmark",
+    "compensation",
+    "data",
+    "market",
+    "pay",
+    "role",
+    "salary"
+   ],
+   "a": "Yes, we benchmark salaries on request. It is included if you want our view on the salaries you are offering, and it is a separate service if you want it as a formal document. Here is what senior engineers in LatAm told us they earn.",
+   "who": "Founder",
+   "link": "/insights/latam-senior-engineer-salary-poll",
+   "linkLabel": "Read the article"
   }
  ]
 }
