@@ -141,12 +141,14 @@ for p in sorted(glob.glob("tools/insights/*.md"), key=lambda x: ORDER.index(os.p
     open("insights/%s.html" % m["slug"], "w").write(page)
 
 url = BASE + "/insights"
-FOR_CANDIDATES = ["career-coaching-session-tell-your-story-in-interviews", "what-latam-engineers-want-from-us-jobs"]
+FOR_CANDIDATES = ["career-coaching-session-tell-your-story-in-interviews", "what-to-expect-from-a-hiring-process-at-a-us-company", "interviewing-in-english-when-it-is-your-second-language", "linkedin-profile-recruiters-actually-find", "what-latam-engineers-want-from-us-jobs"]
 THUMB = {"how-to-hire-senior-engineers-in-latam": ("#4a3cc9,#8f86e8", "1"), "hiring-software-engineers-in-argentina": ("#6a5ae0,#f2a7c3", "AR"),
  "contractor-vs-employee-eor-latam-engineers": ("#0d0b24,#4a3cc9", "203"), "latam-senior-engineer-salary-poll": ("#0d0b24,#8f86e8", "524"),
  "what-i-learned-scaling-hiring-from-40-to-100": ("#8f86e8,#f2a7c3", "100"), "hiring-process-before-your-first-hires": ("#4a3cc9,#f2a7c3", "10"),
  "ai-in-hr-what-to-automate-and-what-a-person-decides": ("#14112b,#6a5ae0", "AI"), "career-coaching-session-tell-your-story-in-interviews": ("#f2a7c3,#8f86e8", "1:1"),
- "what-latam-engineers-want-from-us-jobs": ("#8f86e8,#4a3cc9", "4")}
+ "what-latam-engineers-want-from-us-jobs": ("#8f86e8,#4a3cc9", "4"),
+ "what-to-expect-from-a-hiring-process-at-a-us-company": ("#6a5ae0,#f2a7c3", "US"), "interviewing-in-english-when-it-is-your-second-language": ("#4a3cc9,#f2a7c3", "EN"),
+ "linkedin-profile-recruiters-actually-find": ("#8f86e8,#f2a7c3", "in")}
 allm = arts + [m for m in MANUAL.values()]
 def row(m):
     g, n = THUMB.get(m["slug"], ("#4a3cc9,#8f86e8", ""))
