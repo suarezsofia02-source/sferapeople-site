@@ -8,7 +8,7 @@ read: 4 min read
 ---
 Applying to a US company from outside the US is a strange mix of excitement and guesswork. You're not sure how many conversations are coming, who you'll talk to, or whether silence for a week means no or just a busy founder. Nobody tells you any of this, and it's tiring.
 
-So here's how it usually looks from our side of the table, and what we'd want to know if we were the one waiting for an email.
+This is how it usually looks from our side of the table, and what we'd want to know if we were the one waiting for an email.
 
 ## The order is familiar, the pace is not
 

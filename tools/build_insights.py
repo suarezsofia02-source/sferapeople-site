@@ -99,6 +99,9 @@ STYLE = '''<style>
 def cta():
     return '<div class="cta"><div><h2>Growing your team?</h2><p>Whether it is your first hire or your fiftieth, tell us what you need and we will tell you how we can help.</p></div><a class="btn" href="https://cal.com/sofia-suarez-ms4fk6/intro" target="_blank" rel="noopener">Book a call</a></div>'
 
+CAND_CTA = {"what-to-expect-from-a-hiring-process-at-a-us-company", "interviewing-in-english-when-it-is-your-second-language", "linkedin-profile-recruiters-actually-find"}
+def cta_candidate():
+    return '<div class="cta"><div><h2>Looking for your next role?</h2><p>Tell us what you are aiming for and we will tell you honestly if and how we can help.</p></div><a class="btn" href="https://cal.com/sofia-suarez-ms4fk6/sfera-candidates" target="_blank" rel="noopener">Book a call</a></div>'
 os.makedirs("insights", exist_ok=True)
 MANUAL = {"career-coaching-session-tell-your-story-in-interviews": {
     "slug": "career-coaching-session-tell-your-story-in-interviews", "tag": "Careers", "read": "5 min read",
@@ -136,7 +139,7 @@ for p in sorted(glob.glob("tools/insights/*.md"), key=lambda x: ORDER.index(os.p
     </article>
   </section>
 
-''' % (html.escape(m["tag"]), html.escape(m["read"]), html.escape(m["title"]), render(body), method, datetime.date.fromisoformat(m["date"]).strftime("%B %-d, %Y"), cta())
+''' % (html.escape(m["tag"]), html.escape(m["read"]), html.escape(m["title"]), render(body), method, datetime.date.fromisoformat(m["date"]).strftime("%B %-d, %Y"), cta_candidate() if m["slug"] in CAND_CTA else cta())
             + foot + "\n</div>\n</body>\n</html>\n")
     open("insights/%s.html" % m["slug"], "w").write(page)
 
