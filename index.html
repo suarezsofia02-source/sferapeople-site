@@ -132,6 +132,23 @@ html{scroll-behavior:smooth}
 .js .rvf.in{opacity:1}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.js .rv,.js .rvf{opacity:1;transform:none;transition:none}}
 </style>
+<style>
+@media (prefers-reduced-motion:reduce){.sv.play .ex *{animation:none !important}.sv,.hsph{transition:none}.sv:hover{transform:none}}
+
+@media (max-width:760px){.hero-in{padding-top:400px !important}}
+.horb{position:absolute;left:50%;top:0;width:0;height:0;z-index:2}
+.horb span{position:absolute;white-space:nowrap;transform:translate(-50%,-50%);background:rgba(255,255,255,.85);border:1px solid #fff;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500;color:#14112b;box-shadow:0 10px 26px rgba(90,75,218,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.horb span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#5a4bda;margin-right:8px;vertical-align:1px}
+.horb span.p::before{background:#f2a7c3}
+.hw{display:inline-block;opacity:0;filter:blur(8px);transform:translateY(16px);animation:hwin .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes hwin{to{opacity:1;filter:none;transform:none}}
+@media (max-width:760px){.horb span{font-size:12.5px;padding:6px 11px}}
+@media (prefers-reduced-motion:reduce){.hw{animation:none;opacity:1;filter:none;transform:none}}
+</style>
+<style>
+.nav-wa{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:9999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);color:#14112b;text-decoration:none;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);transition:background .2s,color .2s}
+.nav-wa{color:#1f9d55}.nav-wa:hover{background:#25d366;color:#fff;border-color:#25d366}
+</style>
 </head>
 <body>
 <div style="font-family: Geist, 'Helvetica Neue', Arial, sans-serif; color: #14112b; background: #f3f1fb;">

@@ -131,6 +131,32 @@ html{scroll-behavior:smooth}
 .js .rvf.in{opacity:1}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.js .rv,.js .rvf{opacity:1;transform:none;transition:none}}
 </style>
+<style>
+.nav-wa{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:9999px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);color:#14112b;text-decoration:none;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);transition:background .2s,color .2s}
+.nav-wa{color:#1f9d55}.nav-wa:hover{background:#25d366;color:#fff;border-color:#25d366}
+.tn-live{margin:0;display:inline-flex;align-items:center;gap:10px;font:500 11.5px "Geist Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#d8d3f0}
+.tn-live u{width:7px;height:7px;border-radius:50%;background:#5a4bda;box-shadow:0 0 0 0 rgba(90,75,218,.8);animation:tnp 2s infinite}
+@keyframes tnp{to{box-shadow:0 0 0 9px rgba(90,75,218,0)}}
+.tn{position:relative;width:100%;aspect-ratio:100/86}
+.tn-orb{position:absolute;left:50%;top:51%;border:1px solid rgba(216,211,240,.16);border-radius:50%;transform:translate(-50%,-50%) rotate(-12deg)}
+.tn-o1{width:56%;height:40%}.tn-o2{width:96%;height:72%}
+.tn svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tn-l{stroke:#d8d3f0;stroke-opacity:.22;stroke-width:.2}
+.tn-s{stroke:#f3f1fb;stroke-width:.4;stroke-linecap:round;stroke-dasharray:1.6 98.4;animation:tns 3.6s linear infinite}
+@keyframes tns{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.tn-core{position:absolute;left:50%;top:51%;width:20%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#d8d3f0 0,#5a4bda 38%,#4a3cc9 70%,#14112b 115%);box-shadow:0 0 60px 4px rgba(90,75,218,.45)}
+.tn-n{position:absolute;transform:translate(-6px,-50%)}
+.tn-n.tn-l{transform:translate(calc(-100% + 6px),-50%)}
+.tn-i{display:flex;align-items:center;gap:10px;white-space:nowrap;animation:tnf 8s ease-in-out infinite}
+.tn-n.tn-l .tn-i{flex-direction:row-reverse;text-align:right}
+.tn-n:nth-of-type(odd) .tn-i{animation-delay:-4s}
+@keyframes tnf{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.tn-d{flex:none;width:11px;height:11px;border-radius:50%;background:#f3f1fb;box-shadow:0 0 0 5px rgba(90,75,218,.35)}
+.tn-t b{display:block;font-weight:500;font-size:14px;line-height:17px;color:#f3f1fb}
+.tn-t i{display:block;font:500 10.5px/14px "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#d8d3f0;opacity:.7;font-style:normal}
+@media (max-width:600px){.tn{aspect-ratio:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;padding-top:6px}.tn-orb,.tn svg{display:none}.tn-core{position:static;transform:none;grid-column:1/-1;width:76px;margin:0 auto 6px}.tn-n,.tn-n.tn-l{position:static;transform:none}.tn-n.tn-l .tn-i{flex-direction:row;text-align:left}.tn-i{animation:none}}
+@media (prefers-reduced-motion:reduce){.tn-i,.tn-s,.tn-live u{animation:none}.tn-s{display:none}}
+</style>
 </head>
 <body>
 <div style="font-family: Geist, 'Helvetica Neue', Arial, sans-serif; color: #14112b; background: #f3f1fb;">
