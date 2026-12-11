@@ -81,12 +81,12 @@ function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cl
 function orb(){var s=el('span','sc-orb sm happy');s.innerHTML=ORB;return s}
 function scroll(){body.scrollTop=body.scrollHeight}
 function me(t){body.appendChild(el('div','sc-msg me',t));scroll()}
-var onHome=location.pathname==='/'||location.pathname==='/index.html';
+function pg(p){return(p.replace(/\.html$/,'').replace(/\/index$/,'/').replace(/(.)\/$/,'$1'))||'/'}
 function go(href){
-  var m=href.match(/^\/#([\w-]+)$/);
-  if(m&&onHome){var t=document.getElementById(m[1]);if(t){
+  var m=href.match(/^(\/[\w-]*)#([\w-]+)$/);
+  if(m&&pg(m[1])===pg(location.pathname)){m=[0,0,m[2]];var t=document.getElementById(m[2]);if(t){
     if(window.innerWidth<=520)setOpen(false,true);
-    if(history.replaceState)history.replaceState(null,'','#'+m[1]);
+    if(history.replaceState)history.replaceState(null,'','#'+m[2]);
     try{window.dispatchEvent(new HashChangeEvent('hashchange'))}catch(e){}
     var target=t.closest('#services')&&t.id!=='services'?document.getElementById('services'):t;
     target.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});

@@ -99,7 +99,7 @@ for s in data:
     open("roles/%s.html" % slug, "w").write(page)
     urls.append(url)
 
-fixed = {"/": "index.html", "/talent": "talent.html", "/searches": "searches.html", "/insights": "insights.html", "/privacy": "privacy.html"}
+fixed = {"/": "index.html", "/companies": "companies.html", "/for-talent": "for-talent.html", "/about": "about.html", "/talent": "talent.html", "/searches": "searches.html", "/insights": "insights.html", "/privacy": "privacy.html"}
 ins = sorted(os.path.basename(f)[:-5] for f in glob.glob("insights/*.html"))
 def entry(loc, f): return "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, lastmod(f))
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
