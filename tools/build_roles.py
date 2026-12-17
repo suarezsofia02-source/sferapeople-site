@@ -22,6 +22,20 @@ def lastmod(path):
         return d or TODAY
     except Exception:
         return TODAY
+
+# static fallback list of open searches inside searches.html (the page script redraws it)
+def _static_cards():
+    out = []
+    for s in json.load(open("searches.json"))["searches"]:
+        tags = [s["industry"], s["country"] + " \u00b7 " + s["modality"], s["seniority"]] + (["Always open"] if s.get("evergreen") else [])
+        out.append('<article class="card"><div><h3><a href="/roles/%s" style="color:inherit;text-decoration:none">%s</a></h3><p>%s</p><div class="tags">%s</div></div><a class="btn" href="/talent?role=%s">Apply</a></article>' % (
+            s["slug"], html.escape(s["title"]), html.escape(s["summary"]), "".join("<span>%s</span>" % html.escape(t) for t in tags), s["slug"]))
+    return "\n".join(out)
+_s = open("searches.html").read()
+_a, _b = "<!--static-list-->", "<!--/static-list-->"
+if _a in _s:
+    _s = _s[:_s.index(_a) + len(_a)] + "\n" + _static_cards() + "\n" + _s[_s.index(_b):]
+    open("searches.html", "w").write(_s)
 src = open("searches.html").read()
 head = src[:src.index("</head>")]
 body_open = src[src.index("</head>"):src.index('  <section style="position: relative; padding: 48px 24px 112px')]
@@ -99,7 +113,7 @@ for s in data:
     open("roles/%s.html" % slug, "w").write(page)
     urls.append(url)
 
-fixed = {"/": "index.html", "/companies": "companies.html", "/for-talent": "for-talent.html", "/about": "about.html", "/talent": "talent.html", "/searches": "searches.html", "/insights": "insights.html", "/privacy": "privacy.html"}
+fixed = {"/": "index.html", "/companies": "companies.html", "/for-talent": "for-talent.html", "/about": "about.html", "/security": "security.html", "/talent": "talent.html", "/searches": "searches.html", "/insights": "insights.html", "/privacy": "privacy.html"}
 ins = sorted(os.path.basename(f)[:-5] for f in glob.glob("insights/*.html"))
 def entry(loc, f): return "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, lastmod(f))
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
